@@ -1,10 +1,13 @@
+package MatrixZeroes;
 public class MatrixB
 {
 
     public void setZeroes(int [][] arr)
     {
+
+        
         int m = arr.length;
-        int n = arr[0].length;
+        int n = arr[0].length;              
 
 
         // 1D array to store rows and  columns
